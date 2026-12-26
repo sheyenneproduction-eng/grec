@@ -1,0 +1,11 @@
+{
+  "name": "Ελληνικά",
+  "short_name": "Ελληνικά",
+  "lang": "fr",
+  "start_url": "/grec/",
+  "scope": "/grec/",
+  "display": "standalone",
+  "background_color": "#0d5eaf",
+  "theme_color": "#0d5eaf",
+  "icons": [{ "src": "/grec/icon-512.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }]
+}
